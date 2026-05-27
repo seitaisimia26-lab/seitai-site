@@ -1,0 +1,7 @@
+# robots.txt - 整体シーミア
+# ★ドメインが決まったら Sitemap の URL を変更してください
+
+User-agent: *
+Allow: /
+
+Sitemap: https://seitai-cemia.com/sitemap.xml
